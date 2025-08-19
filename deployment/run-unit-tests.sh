@@ -1,3 +1,4 @@
+
 #!/bin/bash
 #
 # This script runs all tests for the root CDK project, as well as any microservices, Lambda functions, or dependency
